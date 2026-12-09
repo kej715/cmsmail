@@ -112,6 +112,7 @@ servermode:
 say "Mail v"||version||" entering server mode ..."
 isservermode = 1
 "cp set smsg off"
+"cp set run on"
 "cp spool console start noterm"
 do forever
   count = readnewmail()
